@@ -1,0 +1,2 @@
+add_library(details INTERFACE)
+target_include_directories(details INTERFACE threadsafe)
